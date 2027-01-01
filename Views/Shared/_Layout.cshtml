@@ -1,0 +1,54 @@
+﻿<!doctype html>
+<html lang="az">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#101b2a">
+    <title>Ana səhifə | VAXT</title>
+    <link rel="stylesheet" href="~/assets/owlcarousel/owl.carousel.min.css">
+    <link rel="stylesheet" href="~/assets/owlcarousel/owl.theme.default.min.css">
+    <link rel="stylesheet" href="~/assets/css/style.css">
+    <script src="~/assets/js/jquery.min.js" defer></script>
+    <script src="~/assets/owlcarousel/owl.carousel.min.js" defer></script>
+    <script src="~/assets/js/script.js" defer></script>
+</head>
+<body>
+    <header>
+        <div class="container header-inner">
+            <a class="wordmark" href="index.html" aria-label="VAXT ana səhifə"><span class="brand-mark" aria-hidden="true"></span>VAXT<span class="wordmark-detail">SAAT ATELYESİ</span></a>
+            <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="navigation">Menyu</button>
+            <nav id="navigation" aria-label="Əsas menyu">
+                <a href="index.html" aria-current="page">Ana səhifə</a>
+                <a href="shop-list.html">Mağaza</a>
+                <a href="product-list.html">Məhsul siyahısı</a>
+                <a href="accordion.html">Suallar</a>
+                <a href="progress.html">Göstəricilər</a>
+                <a href="tab.html">Məlumat</a>
+            </nav>
+            <button type="button" class="cart-toggle" aria-haspopup="dialog"><span>Səbət</span><span class="cart-count">0</span></button>
+        </div>
+    </header>
+    <div class="container">
+        <main role="main" class="pb-3">
+            @RenderBody()
+        </main>
+    </div>
+
+    <footer>
+        <div class="container footer-grid">
+            <div><a class="wordmark" href="index.html">VAXT</a><p>Qol saatları və saat atelyesi.</p></div>
+            <div><h2>Mağaza</h2><a href="shop-list.html">Saat kolleksiyası</a><a href="product-list.html">Məhsul siyahısı</a></div>
+            <div><h2>Müştəri xidməti</h2><a href="accordion.html">Tez-tez verilən suallar</a><a href="tab.html">Çatdırılma və servis</a></div>
+            <div><h2>VAXT haqqında</h2><a href="progress.html">Göstəricilər</a><a href="index.html#about">Atelyemiz</a></div>
+        </div>
+        <div class="container footer-bottom">© VAXT Saat Atelyesi</div>
+    </footer>
+    <dialog id="cart" aria-labelledby="cart-title">
+        <form method="dialog"><button class="close-cart" aria-label="Bağla">×</button></form>
+        <h2 id="cart-title">Səbət</h2>
+        <ul class="cart-items"></ul>
+        <p class="cart-total"></p>
+    </dialog>
+    <div class="sr-only" role="status" id="site-status"></div>
+</body>
+</html>

@@ -1,0 +1,542 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ASUS\\Desktop\\Watch-MVC\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{25AB40B6-043F-41AC-88A7-6A54593CD9F0}|Watch-MVC.csproj|c:\\users\\asus\\desktop\\watch-mvc\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25AB40B6-043F-41AC-88A7-6A54593CD9F0}|Watch-MVC.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25AB40B6-043F-41AC-88A7-6A54593CD9F0}|Watch-MVC.csproj|c:\\users\\asus\\desktop\\watch-mvc\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25AB40B6-043F-41AC-88A7-6A54593CD9F0}|Watch-MVC.csproj|solutionrelative:controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25AB40B6-043F-41AC-88A7-6A54593CD9F0}|Watch-MVC.csproj|c:\\users\\asus\\desktop\\watch-mvc\\services\\expertservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25AB40B6-043F-41AC-88A7-6A54593CD9F0}|Watch-MVC.csproj|solutionrelative:services\\expertservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25AB40B6-043F-41AC-88A7-6A54593CD9F0}|Watch-MVC.csproj|c:\\users\\asus\\desktop\\watch-mvc\\services\\interfaces\\iexpertservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25AB40B6-043F-41AC-88A7-6A54593CD9F0}|Watch-MVC.csproj|solutionrelative:services\\interfaces\\iexpertservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25AB40B6-043F-41AC-88A7-6A54593CD9F0}|Watch-MVC.csproj|c:\\users\\asus\\desktop\\watch-mvc\\models\\homevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25AB40B6-043F-41AC-88A7-6A54593CD9F0}|Watch-MVC.csproj|solutionrelative:models\\homevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25AB40B6-043F-41AC-88A7-6A54593CD9F0}|Watch-MVC.csproj|c:\\users\\asus\\desktop\\watch-mvc\\services\\galleryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25AB40B6-043F-41AC-88A7-6A54593CD9F0}|Watch-MVC.csproj|solutionrelative:services\\galleryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25AB40B6-043F-41AC-88A7-6A54593CD9F0}|Watch-MVC.csproj|c:\\users\\asus\\desktop\\watch-mvc\\services\\interfaces\\igalleryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25AB40B6-043F-41AC-88A7-6A54593CD9F0}|Watch-MVC.csproj|solutionrelative:services\\interfaces\\igalleryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25AB40B6-043F-41AC-88A7-6A54593CD9F0}|Watch-MVC.csproj|c:\\users\\asus\\desktop\\watch-mvc\\services\\testimonialservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25AB40B6-043F-41AC-88A7-6A54593CD9F0}|Watch-MVC.csproj|solutionrelative:services\\testimonialservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25AB40B6-043F-41AC-88A7-6A54593CD9F0}|Watch-MVC.csproj|c:\\users\\asus\\desktop\\watch-mvc\\services\\interfaces\\itestimonialservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25AB40B6-043F-41AC-88A7-6A54593CD9F0}|Watch-MVC.csproj|solutionrelative:services\\interfaces\\itestimonialservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25AB40B6-043F-41AC-88A7-6A54593CD9F0}|Watch-MVC.csproj|c:\\users\\asus\\desktop\\watch-mvc\\services\\aboutservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25AB40B6-043F-41AC-88A7-6A54593CD9F0}|Watch-MVC.csproj|solutionrelative:services\\aboutservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25AB40B6-043F-41AC-88A7-6A54593CD9F0}|Watch-MVC.csproj|c:\\users\\asus\\desktop\\watch-mvc\\services\\interfaces\\iaboutservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25AB40B6-043F-41AC-88A7-6A54593CD9F0}|Watch-MVC.csproj|solutionrelative:services\\interfaces\\iaboutservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25AB40B6-043F-41AC-88A7-6A54593CD9F0}|Watch-MVC.csproj|c:\\users\\asus\\desktop\\watch-mvc\\services\\blogservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25AB40B6-043F-41AC-88A7-6A54593CD9F0}|Watch-MVC.csproj|solutionrelative:services\\blogservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25AB40B6-043F-41AC-88A7-6A54593CD9F0}|Watch-MVC.csproj|c:\\users\\asus\\desktop\\watch-mvc\\services\\interfaces\\iblogservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25AB40B6-043F-41AC-88A7-6A54593CD9F0}|Watch-MVC.csproj|solutionrelative:services\\interfaces\\iblogservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25AB40B6-043F-41AC-88A7-6A54593CD9F0}|Watch-MVC.csproj|c:\\users\\asus\\desktop\\watch-mvc\\services\\interfaces\\icategoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25AB40B6-043F-41AC-88A7-6A54593CD9F0}|Watch-MVC.csproj|solutionrelative:services\\interfaces\\icategoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25AB40B6-043F-41AC-88A7-6A54593CD9F0}|Watch-MVC.csproj|c:\\users\\asus\\desktop\\watch-mvc\\services\\categoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25AB40B6-043F-41AC-88A7-6A54593CD9F0}|Watch-MVC.csproj|solutionrelative:services\\categoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25AB40B6-043F-41AC-88A7-6A54593CD9F0}|Watch-MVC.csproj|c:\\users\\asus\\desktop\\watch-mvc\\services\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25AB40B6-043F-41AC-88A7-6A54593CD9F0}|Watch-MVC.csproj|solutionrelative:services\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25AB40B6-043F-41AC-88A7-6A54593CD9F0}|Watch-MVC.csproj|c:\\users\\asus\\desktop\\watch-mvc\\services\\interfaces\\iproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25AB40B6-043F-41AC-88A7-6A54593CD9F0}|Watch-MVC.csproj|solutionrelative:services\\interfaces\\iproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25AB40B6-043F-41AC-88A7-6A54593CD9F0}|Watch-MVC.csproj|c:\\users\\asus\\desktop\\watch-mvc\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{25AB40B6-043F-41AC-88A7-6A54593CD9F0}|Watch-MVC.csproj|solutionrelative:views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25AB40B6-043F-41AC-88A7-6A54593CD9F0}|Watch-MVC.csproj|c:\\users\\asus\\desktop\\watch-mvc\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{25AB40B6-043F-41AC-88A7-6A54593CD9F0}|Watch-MVC.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25AB40B6-043F-41AC-88A7-6A54593CD9F0}|Watch-MVC.csproj|c:\\users\\asus\\desktop\\watch-mvc\\dal\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25AB40B6-043F-41AC-88A7-6A54593CD9F0}|Watch-MVC.csproj|solutionrelative:dal\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25AB40B6-043F-41AC-88A7-6A54593CD9F0}|Watch-MVC.csproj|c:\\users\\asus\\desktop\\watch-mvc\\models\\aboutfeature.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25AB40B6-043F-41AC-88A7-6A54593CD9F0}|Watch-MVC.csproj|solutionrelative:models\\aboutfeature.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25AB40B6-043F-41AC-88A7-6A54593CD9F0}|Watch-MVC.csproj|c:\\users\\asus\\desktop\\watch-mvc\\models\\about.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25AB40B6-043F-41AC-88A7-6A54593CD9F0}|Watch-MVC.csproj|solutionrelative:models\\about.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25AB40B6-043F-41AC-88A7-6A54593CD9F0}|Watch-MVC.csproj|c:\\users\\asus\\desktop\\watch-mvc\\models\\gallery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25AB40B6-043F-41AC-88A7-6A54593CD9F0}|Watch-MVC.csproj|solutionrelative:models\\gallery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25AB40B6-043F-41AC-88A7-6A54593CD9F0}|Watch-MVC.csproj|c:\\users\\asus\\desktop\\watch-mvc\\models\\testimonial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25AB40B6-043F-41AC-88A7-6A54593CD9F0}|Watch-MVC.csproj|solutionrelative:models\\testimonial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25AB40B6-043F-41AC-88A7-6A54593CD9F0}|Watch-MVC.csproj|c:\\users\\asus\\desktop\\watch-mvc\\models\\expert.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25AB40B6-043F-41AC-88A7-6A54593CD9F0}|Watch-MVC.csproj|solutionrelative:models\\expert.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25AB40B6-043F-41AC-88A7-6A54593CD9F0}|Watch-MVC.csproj|c:\\users\\asus\\desktop\\watch-mvc\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25AB40B6-043F-41AC-88A7-6A54593CD9F0}|Watch-MVC.csproj|solutionrelative:models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25AB40B6-043F-41AC-88A7-6A54593CD9F0}|Watch-MVC.csproj|c:\\users\\asus\\desktop\\watch-mvc\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25AB40B6-043F-41AC-88A7-6A54593CD9F0}|Watch-MVC.csproj|solutionrelative:models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25AB40B6-043F-41AC-88A7-6A54593CD9F0}|Watch-MVC.csproj|c:\\users\\asus\\desktop\\watch-mvc\\models\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25AB40B6-043F-41AC-88A7-6A54593CD9F0}|Watch-MVC.csproj|solutionrelative:models\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25AB40B6-043F-41AC-88A7-6A54593CD9F0}|Watch-MVC.csproj|c:\\users\\asus\\desktop\\watch-mvc\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{25AB40B6-043F-41AC-88A7-6A54593CD9F0}|Watch-MVC.csproj|solutionrelative:views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 16,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ExpertService.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\Watch-MVC\\Services\\ExpertService.cs",
+              "RelativeDocumentMoniker": "Services\\ExpertService.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\Watch-MVC\\Services\\ExpertService.cs",
+              "RelativeToolTip": "Services\\ExpertService.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAxwBEAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2027-01-01T15:49:17.384Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IExpertService.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\Watch-MVC\\Services\\Interfaces\\IExpertService.cs",
+              "RelativeDocumentMoniker": "Services\\Interfaces\\IExpertService.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\Watch-MVC\\Services\\Interfaces\\IExpertService.cs",
+              "RelativeToolTip": "Services\\Interfaces\\IExpertService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2027-01-01T15:47:44.557Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "GalleryService.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\Watch-MVC\\Services\\GalleryService.cs",
+              "RelativeDocumentMoniker": "Services\\GalleryService.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\Watch-MVC\\Services\\GalleryService.cs",
+              "RelativeToolTip": "Services\\GalleryService.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAA1wBEAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2027-01-01T15:45:43.62Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "IGalleryService.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\Watch-MVC\\Services\\Interfaces\\IGalleryService.cs",
+              "RelativeDocumentMoniker": "Services\\Interfaces\\IGalleryService.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\Watch-MVC\\Services\\Interfaces\\IGalleryService.cs",
+              "RelativeToolTip": "Services\\Interfaces\\IGalleryService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2027-01-01T15:44:44.973Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "TestimonialService.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\Watch-MVC\\Services\\TestimonialService.cs",
+              "RelativeDocumentMoniker": "Services\\TestimonialService.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\Watch-MVC\\Services\\TestimonialService.cs",
+              "RelativeToolTip": "Services\\TestimonialService.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAYwBEAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2027-01-01T15:43:20.439Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ITestimonialService.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\Watch-MVC\\Services\\Interfaces\\ITestimonialService.cs",
+              "RelativeDocumentMoniker": "Services\\Interfaces\\ITestimonialService.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\Watch-MVC\\Services\\Interfaces\\ITestimonialService.cs",
+              "RelativeToolTip": "Services\\Interfaces\\ITestimonialService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2027-01-01T15:42:17.734Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AboutService.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\Watch-MVC\\Services\\AboutService.cs",
+              "RelativeDocumentMoniker": "Services\\AboutService.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\Watch-MVC\\Services\\AboutService.cs",
+              "RelativeToolTip": "Services\\AboutService.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAwBEAAABbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2027-01-01T15:37:43.196Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "IAboutService.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\Watch-MVC\\Services\\Interfaces\\IAboutService.cs",
+              "RelativeDocumentMoniker": "Services\\Interfaces\\IAboutService.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\Watch-MVC\\Services\\Interfaces\\IAboutService.cs",
+              "RelativeToolTip": "Services\\Interfaces\\IAboutService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2027-01-01T15:36:52.544Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "BlogService.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\Watch-MVC\\Services\\BlogService.cs",
+              "RelativeDocumentMoniker": "Services\\BlogService.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\Watch-MVC\\Services\\BlogService.cs",
+              "RelativeToolTip": "Services\\BlogService.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAwBAAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2027-01-01T15:32:04.007Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "IBlogService.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\Watch-MVC\\Services\\Interfaces\\IBlogService.cs",
+              "RelativeDocumentMoniker": "Services\\Interfaces\\IBlogService.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\Watch-MVC\\Services\\Interfaces\\IBlogService.cs",
+              "RelativeToolTip": "Services\\Interfaces\\IBlogService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2027-01-01T15:31:21.044Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "CategoryService.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\Watch-MVC\\Services\\CategoryService.cs",
+              "RelativeDocumentMoniker": "Services\\CategoryService.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\Watch-MVC\\Services\\CategoryService.cs",
+              "RelativeToolTip": "Services\\CategoryService.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAswBIAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2027-01-01T15:06:34.455Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ICategoryService.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\Watch-MVC\\Services\\Interfaces\\ICategoryService.cs",
+              "RelativeDocumentMoniker": "Services\\Interfaces\\ICategoryService.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\Watch-MVC\\Services\\Interfaces\\ICategoryService.cs",
+              "RelativeToolTip": "Services\\Interfaces\\ICategoryService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2027-01-01T15:05:34.504Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ProductService.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\Watch-MVC\\Services\\ProductService.cs",
+              "RelativeDocumentMoniker": "Services\\ProductService.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\Watch-MVC\\Services\\ProductService.cs",
+              "RelativeToolTip": "Services\\ProductService.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAIA+wBEAAABQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2027-01-01T14:57:46.557Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "IProductService.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\Watch-MVC\\Services\\Interfaces\\IProductService.cs",
+              "RelativeDocumentMoniker": "Services\\Interfaces\\IProductService.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\Watch-MVC\\Services\\Interfaces\\IProductService.cs",
+              "RelativeToolTip": "Services\\Interfaces\\IProductService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2027-01-01T14:56:40.058Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\Watch-MVC\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\Watch-MVC\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Controllers\\HomeController.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAowCoAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2027-01-01T14:10:33.99Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "HomeVm.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\Watch-MVC\\Models\\HomeVm.cs",
+              "RelativeDocumentMoniker": "Models\\HomeVm.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\Watch-MVC\\Models\\HomeVm.cs",
+              "RelativeToolTip": "Models\\HomeVm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAoAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2027-01-01T13:51:57.452Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\Watch-MVC\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\Watch-MVC\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABUAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2027-01-01T11:24:15.096Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\Watch-MVC\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\Watch-MVC\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAB/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2027-01-01T11:23:01.976Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\Watch-MVC\\DAL\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "DAL\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\Watch-MVC\\DAL\\AppDbContext.cs",
+              "RelativeToolTip": "DAL\\AppDbContext.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAYwBIAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2027-01-01T11:20:38.496Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "AboutFeature.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\Watch-MVC\\Models\\AboutFeature.cs",
+              "RelativeDocumentMoniker": "Models\\AboutFeature.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\Watch-MVC\\Models\\AboutFeature.cs",
+              "RelativeToolTip": "Models\\AboutFeature.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2027-01-01T11:15:26.743Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "About.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\Watch-MVC\\Models\\About.cs",
+              "RelativeDocumentMoniker": "Models\\About.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\Watch-MVC\\Models\\About.cs",
+              "RelativeToolTip": "Models\\About.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2027-01-01T11:14:05.577Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Gallery.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\Watch-MVC\\Models\\Gallery.cs",
+              "RelativeDocumentMoniker": "Models\\Gallery.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\Watch-MVC\\Models\\Gallery.cs",
+              "RelativeToolTip": "Models\\Gallery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2027-01-01T11:10:24.487Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Testimonial.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\Watch-MVC\\Models\\Testimonial.cs",
+              "RelativeDocumentMoniker": "Models\\Testimonial.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\Watch-MVC\\Models\\Testimonial.cs",
+              "RelativeToolTip": "Models\\Testimonial.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2027-01-01T11:08:49.681Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Expert.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\Watch-MVC\\Models\\Expert.cs",
+              "RelativeDocumentMoniker": "Models\\Expert.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\Watch-MVC\\Models\\Expert.cs",
+              "RelativeToolTip": "Models\\Expert.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2027-01-01T11:07:15.928Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\Watch-MVC\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "Models\\Product.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\Watch-MVC\\Models\\Product.cs",
+              "RelativeToolTip": "Models\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2027-01-01T10:50:50.405Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Category.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\Watch-MVC\\Models\\Category.cs",
+              "RelativeDocumentMoniker": "Models\\Category.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\Watch-MVC\\Models\\Category.cs",
+              "RelativeToolTip": "Models\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2027-01-01T10:47:01.699Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "BaseEntity.cs",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\Watch-MVC\\Models\\BaseEntity.cs",
+              "RelativeDocumentMoniker": "Models\\BaseEntity.cs",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\Watch-MVC\\Models\\BaseEntity.cs",
+              "RelativeToolTip": "Models\\BaseEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2027-01-01T10:44:24.671Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\Watch-MVC\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\Watch-MVC\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAHYAAAAAAAAAAAAuwIEAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2027-01-01T10:33:01.199Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\Watch-MVC\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\Watch-MVC\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2027-01-01T10:30:48.009Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
